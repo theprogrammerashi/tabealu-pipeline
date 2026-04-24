@@ -1,0 +1,48 @@
+# ── Environment & Secrets ──
+.env
+*.env.local
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──
+venv/
+.venv/
+env/
+
+# ── DuckDB Database ──
+*.duckdb
+*.duckdb.wal
+data/
+
+# ── Generated Exports ──
+exports/
+
+# ── Uploads ──
+uploads/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Pytest ──
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ── Lock files from portalocker ──
+*.lock

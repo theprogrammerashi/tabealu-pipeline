@@ -1,0 +1,32 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database (local file — no server needed)
+duckdb==1.2.1
+
+# Validation
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Auth
+python-jose[cryptography]==3.3.0
+
+# Rate Limiting
+slowapi==0.1.9
+
+# Excel
+openpyxl==3.1.5
+
+# Tableau Cloud
+tableauserverclient==0.34
+
+# File locking
+portalocker==3.0.0
+
+# Testing
+pytest==8.3.4
+
+# Utilities
+python-dotenv==1.0.1
